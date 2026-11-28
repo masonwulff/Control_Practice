@@ -44,9 +44,4 @@ Start/Stop/Reset pushbuttons, a jam switch, motor (green) and fault (red) lamps,
 2. Open `ControlsPractice.project`.
 3. Start **CODESYS Control Win** from the system tray, set it as the gateway device, then build, log in, and run.
 
-`.project` is a binary file, so GitHub can't show line-by-line diffs; the key code is summarized above.
-
-## Next
-
-- Connect the state machine to a **Factory I/O** 3D conveyor scene over Modbus TCP
-- Rewrite the state machine in **SFC** and in Ladder
+`.project` is a binary file, so GitHub can't show line-by-line diffs; the key code is summarized above.\
