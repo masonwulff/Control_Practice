@@ -1,0 +1,9 @@
+# CODESYS generated / per-user files
+*.opt
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.precompilecache
+*.~u
+*.bak
+*.backup
